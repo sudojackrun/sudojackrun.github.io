@@ -278,7 +278,10 @@ a.card { text-decoration: none; display: block; }
 .role-meta h3 { font-size: 1.7rem; margin: 8px 0 6px; }
 .role-meta .org { font-weight: 600; }
 .role-badge { display: inline-block; margin-top: 14px; font-size: 0.75rem; font-weight: 700; padding: 4px 10px; border-radius: 100px; background: var(--sage); border: 1.5px solid var(--ink); }
-.role-body > p { color: var(--ink-soft); font-size: 1.08rem; margin-bottom: 24px; max-width: 680px; }
+.role-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.role-badges .role-badge { margin-top: 0; }
+.role-badge.rust { background: var(--rust); color: white; }
+.role-body > p {color: var(--ink-soft); font-size: 1.08rem; margin-bottom: 24px; max-width: 680px; }
 .role-body > p strong { color: var(--ink); }
 .points { list-style: none; display: grid; gap: 14px; margin-bottom: 24px; }
 .points li { position: relative; padding-left: 30px; }
