@@ -108,9 +108,9 @@ h3 { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; lin
     background: var(--cream); border-bottom: 2px solid var(--ink); padding: 8px var(--gutter) 16px;
   }
   .nav-links.open { display: flex; }
-  .nav-links a { padding: 14px 4px; border-radius: 0; border-bottom: 1px solid var(--line); font-size: 1.05rem; }
+  .nav-links a { display: block; padding: 16px 4px; border-radius: 0; border-bottom: 1px solid var(--line); font-size: 1.1rem; }
   .nav-links a[aria-current="page"] { background: none; color: var(--rust); }
-  .nav-links .nav-cta { margin: 12px 0 0; text-align: center; border-radius: 100px; border-bottom: 2px solid var(--ink); }
+  .nav-links .nav-cta { margin: 18px 0 4px; padding: 14px; text-align: center; border-radius: 100px; border: 2px solid var(--ink); }
 }
 
 /* ---------- Buttons ---------- */
@@ -178,13 +178,6 @@ a.card { text-decoration: none; display: block; }
 .grid-3 { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 900px) { .grid-3 { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
-
-/* ---------- Marquee ---------- */
-.marquee { background: var(--rust); color: white; border-block: 2px solid var(--ink); overflow: hidden; padding: 16px 0; }
-.marquee-track { display: flex; width: max-content; gap: 40px; animation: marquee 34s linear infinite; }
-.marquee span { font-family: var(--display); font-weight: 700; font-size: 1.25rem; white-space: nowrap; }
-.marquee span.star { color: var(--gold); }
-@keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ---------- CTA band ---------- */
 .cta-band { text-align: center; }
