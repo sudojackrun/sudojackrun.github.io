@@ -1,6 +1,6 @@
 # Jack Sisk
 
-> Jack Sisk is a Solutions Design Analyst at Fouts Bros, Inc., a fire apparatus company in Georgia. He is the company's HubSpot admin and a certified Salesforce Admin (secondary admin on the team's Salesforce org). On the side, he builds and manages websites and handles local SEO for small businesses.
+> Jack Sisk is a Solutions Design Analyst at Fouts Bros, Inc., a fire apparatus company in Georgia. He is the company's HubSpot admin and a Salesforce Certified Platform Administrator (secondary admin on the team's Salesforce org). On the side, he builds and manages websites and handles local SEO for small businesses.
 
 ## About
 - Role: Solutions Design Analyst at Fouts Bros, Inc.
